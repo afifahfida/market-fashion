@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Fashion</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f5f6f8; color: #1f2430; }
+    header { background: #24314f; color: #fff; padding: 12px 24px; display: flex; gap: 16px; align-items: center; }
+    header b { margin-right: auto; }
+    main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+    .kartu { background: #fff; border: 1px solid #e1e4ea; border-radius: 8px; padding: 16px; margin-bottom: 16px; overflow-x: auto; }
+    input, select, button { font: inherit; padding: 7px 10px; border: 1px solid #c5cad5; border-radius: 6px; margin: 0 6px 6px 0; }
+    button { background: #2f56b0; color: #fff; border-color: #2f56b0; cursor: pointer; }
+    button.abu { background: #fff; color: #24314f; }
+    button:disabled { opacity: .4; cursor: default; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #e8eaf0; }
+    #pesan { min-height: 22px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header><b>Market Fashion</b><span id="siapa"></span><button id="keluar" class="abu" hidden>Keluar</button></header>
+  <main>
+    <div id="pesan"></div>
+    <form id="login" class="kartu" hidden>
+      <h2>Login</h2>
+      <input name="username" placeholder="Username" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button>Masuk</button>
+    </form>
+    <nav id="menu"></nav>
+    <div id="isi"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
