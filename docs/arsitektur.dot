@@ -1,0 +1,16 @@
+digraph A {
+  rankdir=LR; dpi=170; nodesep=0.5;
+  node [shape=box, style="rounded,filled", fillcolor="#dbe5f1", fontname="DejaVu Sans", fontsize=11, margin="0.2,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  user [label="Pengguna\n(admin, operator, manajer)", fillcolor=white];
+  fe [label="Frontend\nHTML + CSS + JavaScript\n(browser)"];
+  be [label="Backend\nNode.js + Express\nport 3000"];
+  db [label="MySQL 8\ndatabase fashion_tubes", shape=cylinder];
+  bk [label="Tempat backup\n(rencana Tahap 5)\nfull dump + binary log", style="dashed,filled", fillcolor=white];
+  gen [label="generator_tubes.py\n(Python)", fillcolor=white];
+  user -> fe;
+  fe -> be [label=" HTTP / JSON\n (cookie sesi)", dir=both];
+  be -> db [label=" SQL (prepared statement)\n akun app_fashion", dir=both];
+  db -> bk [style=dashed, label=" mysqldump, binlog"];
+  gen -> db [label=" isi data (sekali)"];
+}
