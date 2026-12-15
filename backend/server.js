@@ -73,6 +73,7 @@ async function ubahData(req, kerja) {
 // ---------- login ----------
 app.post('/api/login', async (req, res) => {
   const { username, password } = req.body || {};
+  
   const [rows] = await db.execute(
     'SELECT id, username, password_hash, role FROM pengguna WHERE username = ?', [String(username || '')]);
   const user = rows[0];

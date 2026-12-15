@@ -1,0 +1,12 @@
+no_hp pelanggan             1.0 detik
+produk_pakaian              0.1 detik
+pengguna                    0.8 detik
+transaksi_pembelian        49.8 detik
+TOTAL                      51.7 detik
+
+tabel                    COUNT(*)  data (MB)  index (MB)
+pelanggan                    3000       0.38        0.00
+produk_pakaian               3000       0.23        0.00
+transaksi_pembelian       1000000      45.56       92.70
+pengguna                       12       0.02        0.02
+audit_log                       0       0.02        0.00
